@@ -21,6 +21,6 @@ Use the same model version, data snapshot, questions, tools and settings. Run co
 | Dates | 4 |
 | Tricky edge cases | 4 |
 
-Write the actual questions from schema and agreed rules before reviewing generated results; independently verify SQL reference answers against the final data. Score 1 for correct, 0 for incorrect. Accuracy = correct / 20 × 100%; each correct answer is five percentage points. Compare the difference in percentage points and surface question-level outcomes and limitations. No measured results yet.
+The [approved question bank](questions.md) records all twenty questions and what each tests. The questions were chosen from schema and rules before generating data; independently verify SQL reference answers against the final data. Evaluator-only descriptions and SQL must not be supplied to the model. Score 1 for correct, 0 for incorrect. Accuracy = correct / 20 × 100%; each correct answer is five percentage points. Compare the difference in percentage points and surface question-level outcomes and limitations. No measured results yet.
 
 Markdown versus YAML versus JSON is deliberately a future experiment using identical context content; it is out of scope for version one.
