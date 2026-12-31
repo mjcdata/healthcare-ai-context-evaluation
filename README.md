@@ -8,8 +8,8 @@ How much does healthcare business context affect the accuracy of AI generated an
 
 | Phase | Status | Completion criterion |
 | --- | --- | --- |
-| 1. Experiment design | In progress | Agree on questions, controls, and scoring rules |
-| 2. Synthetic database | Not started | Generate reproducible claims and validate the schema |
+| 1. Experiment design | Complete | Agree on questions, controls, and scoring rules |
+| 2. Synthetic database | In progress | Generate reproducible claims and validate the schema |
 | 3. Business context | Not started | Define and test business rules, joins, and terminology |
 | 4. AI evaluation | Not started | Run both conditions and score against verified SQL |
 | 5. Visualization | Not started | Visualize accuracy, error patterns, and limitations |
@@ -50,4 +50,4 @@ Synthetic or explicitly licensed public data only. No real patient records, empl
 
 ## Status
 
-Phase 1: experiment design in progress. No evaluation results or improvement are claimed.
+Phase 2: database schema and generation scope agreed. Planned local DuckDB dataset: 500 synthetic members, 50 providers, and approximately 5,000 claims during 2025. No database has been generated and no evaluation results or improvement are claimed.
