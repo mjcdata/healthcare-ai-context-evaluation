@@ -8,7 +8,7 @@ How much does healthcare business context affect the accuracy of AI generated an
 
 | Phase | Status | Completion criterion |
 | --- | --- | --- |
-| 1. Experiment design | Complete | Agree on questions, controls, and scoring rules |
+| 1. Experiment design | Complete | Agree on question categories, controls, and scoring rules |
 | 2. Synthetic database | In progress | Generate reproducible claims and validate the schema |
 | 3. Business context | Not started | Define and test business rules, joins, and terminology |
 | 4. AI evaluation | Not started | Run both conditions and score against verified SQL |
@@ -32,15 +32,16 @@ Compare both sets of answers with independently verified reference SQL. Keep the
 - Cases where context helps, has no effect, or introduces errors
 - Reproducibility and limitations
 
-## Planned structure
+## Repository structure
 
-```text
-data/           Synthetic claims and database setup
-context/        Business definitions, relationships, and rules
-evaluation/     Questions, reference SQL, and scoring
-visualization/  Results and error analysis
-tests/          Validation and automated checks
-```
+| Folder | Phase | Purpose |
+| --- | --- | --- |
+| [synthetic_data](synthetic_data/README.md) | 2 | Rules, schema, data dictionary, generation, validation, local output |
+| [business_context](business_context/README.md) | 3 | Definitions, analysis rules, and join guidance supplied to the AI |
+| [evaluation](evaluation/README.md) | 4 | Questions, verified SQL, evaluation runner, scoring, and results |
+| [visualization](visualization/README.md) | 5 | Accuracy comparison and question-level evidence |
+
+Phase 1 is overall design; phase 6 is portfolio integration. The root README tracks the phases.
 
 Favor modular design, clear responsibilities, and SOLID principles where they simplify the work. Lead the visualization with the comparison of results.
 
@@ -50,4 +51,4 @@ Synthetic or explicitly licensed public data only. No real patient records, empl
 
 ## Status
 
-Phase 2: database schema and generation scope agreed. Planned local DuckDB dataset: 500 synthetic members, 50 providers, and approximately 5,000 claims from January 1 through December 31, 2026 (inclusive). No database has been generated and no evaluation results or improvement are claimed.
+Phase 2: schema, generation rules, and repository architecture agreed; documentation scaffold ready. Next: create the DuckDB tables together, then generate and validate a small sample. Planned local DuckDB dataset: 500 synthetic members, 50 providers, and approximately 5,000 claims from January 1 through December 31, 2026 (inclusive). No executable generator, database, evaluation, or visualization has been built. No accuracy improvement is claimed. Format comparison (Markdown, YAML, JSON) is a separate follow-up experiment.
