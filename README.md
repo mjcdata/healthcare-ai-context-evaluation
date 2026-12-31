@@ -4,6 +4,17 @@
 
 How much does healthcare business context affect the accuracy of AI generated answers?
 
+## Project phases
+
+| Phase | Status | Completion criterion |
+| --- | --- | --- |
+| 1. Experiment design | In progress | Agree on questions, controls, and scoring rules |
+| 2. Synthetic database | Not started | Generate reproducible claims and validate the schema |
+| 3. Business context | Not started | Define and test business rules, joins, and terminology |
+| 4. AI evaluation | Not started | Run both conditions and score against verified SQL |
+| 5. Visualization | Not started | Visualize accuracy, error patterns, and limitations |
+| 6. Portfolio integration | Not started | Verify the case study in a portfolio preview and review release |
+
 ## Experiment
 
 Use synthetic healthcare claims to compare the same AI model and questions under two conditions.
@@ -39,4 +50,4 @@ Synthetic or explicitly licensed public data only. No real patient records, empl
 
 ## Status
 
-Planning. The experiment is not yet implemented; no results or improvement are claimed.
+Phase 1: experiment design in progress. No evaluation results or improvement are claimed.
