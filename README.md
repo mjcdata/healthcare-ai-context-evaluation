@@ -50,4 +50,4 @@ Synthetic or explicitly licensed public data only. No real patient records, empl
 
 ## Status
 
-Phase 2: database schema and generation scope agreed. Planned local DuckDB dataset: 500 synthetic members, 50 providers, and approximately 5,000 claims during 2025. No database has been generated and no evaluation results or improvement are claimed.
+Phase 2: database schema and generation scope agreed. Planned local DuckDB dataset: 500 synthetic members, 50 providers, and approximately 5,000 claims from January 1 through December 31, 2026 (inclusive). No database has been generated and no evaluation results or improvement are claimed.
