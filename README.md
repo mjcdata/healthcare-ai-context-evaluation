@@ -8,7 +8,7 @@ How much does healthcare business context affect the accuracy of AI generated an
 
 | Phase | Status | Completion criterion |
 | --- | --- | --- |
-| 1. Experiment design | Complete | Agree on question categories, controls, and scoring rules |
+| 1. Experiment design | Complete | Agree on questions, controls, and scoring rules |
 | 2. Synthetic database | In progress | Generate reproducible claims and validate the schema |
 | 3. Business context | Not started | Define and test business rules, joins, and terminology |
 | 4. AI evaluation | Not started | Run both conditions and score against verified SQL |
@@ -26,6 +26,8 @@ Use synthetic healthcare claims to compare the same AI model and questions under
 Compare both sets of answers with independently verified reference SQL. Keep the data, model, tools, questions, and scoring criteria consistent.
 
 ## Evaluation
+
+[Twenty approved evaluation questions](evaluation/questions.md), four per category, each with its test purpose. Reference SQL and scoring details will be validated after data generation.
 
 - Answer accuracy and change in accuracy
 - Errors involving claim status, joins, and financial definitions
